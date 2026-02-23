@@ -1,0 +1,24 @@
+{
+  "name": "termcast-demo",
+  "version": "1.0.0",
+  "title": "Termcast Demo",
+  "description": "A feature-rich demo showcasing termcast capabilities — lists, forms, graphs, charts, system monitoring, and more",
+  "author": "spqw",
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "index",
+      "title": "Termcast Demo",
+      "description": "Interactive showcase of termcast features",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.93.3"
+  },
+  "devDependencies": {
+    "@types/node": "~22.13.14",
+    "@types/react": "^19.1.2",
+    "typescript": "^5.8.2"
+  }
+}
